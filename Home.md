@@ -18,15 +18,47 @@ OUTPUT
 * 3D acoustics
 * Haptic Feedback via smartphone
 
-
 ## Best Case
 
 * custom microcontroller (magic wand)
 
 INPUT
-* Voice commands
+* Voice commands (e.g.: spells)
 * Via microcontroller
 
 OUTPUT
 * Voice acted Interface/Story
 * Haptic feedback via Microcontroller
+
+## Timeline
+
+### November
+* research of similar projects
+* search for a short story
+
+### December
+* start writing script
+* start testing Unity 3D spatial audio
+* start working on input methods
+
+### January
+* finished input methods
+* finished story script
+* implement text-to-speech voiceover
+
+* start working on microcontroller
+
+
+### February
+* start audio recordings
+* implement microcontroller input
+
+### March
+
+* fixing bugs
+* final testing phase
+* working on details
+
+### April
+
+* finished
