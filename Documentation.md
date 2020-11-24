@@ -1,0 +1,1 @@
+09.11 - 23.11 research on already existing Projects
