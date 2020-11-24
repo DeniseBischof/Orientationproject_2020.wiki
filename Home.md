@@ -45,7 +45,6 @@ OUTPUT
 * finished input methods
 * finished story script
 * implement text-to-speech voiceover
-
 * start working on microcontroller
 
 
