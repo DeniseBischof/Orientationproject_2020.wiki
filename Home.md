@@ -20,6 +20,8 @@ OUTPUT
 
 ## Best Case
 
+* different endings
+* random Events
 * custom microcontroller (magic wand)
 
 INPUT
