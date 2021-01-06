@@ -1,8 +1,6 @@
 # Inspirations
 
 
-
-
 ## Alt-Frequencies
 
 Alt-Frequencies is an audio mystery game where you use the airwaves to open the world’s eyes to the truth. Record, rewind time and broadcast snippets of radio shows to expose radio hosts, conspiracy theorists, politicians, underground activists - and a dog.
@@ -31,3 +29,7 @@ Alt-Frequencies is an audio mystery game where you use the airwaves to open the 
 Building upon the foundations established with Uncharted 4: A Thief’s End, The Last of Us Part II features more than 60 accessibility settings, with expanded options focused on fine-motor and hearing, as well as completely new features that benefit low-vision and blind players.
 
 [Accessibility Options for The Last of Us Part II](https://www.playstation.com/en-us/games/the-last-of-us-part-ii-ps4/accessibility/)
+
+## Harry Potter Kano Coding Kit
+
+[Harry Potter Kano Coding Kit](https://www.amazon.de/Kano-Harry-Potter-Kodier-Set-Zauberstab/dp/B07C7X8LG9)
