@@ -48,7 +48,7 @@ OUTPUT
 * finished input methods
 * finished story script **✓**
 * implement text-to-speech voiceover 
-* start working on microcontroller
+* start working on microcontroller **½**
 
 
 ### February
