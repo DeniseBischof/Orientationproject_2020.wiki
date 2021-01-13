@@ -9,8 +9,8 @@ This is the Homepage for my Orientationproject for the WS 2020.
 * customized story matching the auditive playstyle
 
 INPUT
-* via Touchscreen swipes
-* via player sounds
+* via Touchscreen
+* Voice commands (e.g.: spells)
 
 OUTPUT
 * Text-to-Speech Interface
@@ -23,9 +23,10 @@ OUTPUT
 * different endings
 * random Events
 * custom microcontroller (magic wand)
+* save function
 
 INPUT
-* Voice commands (e.g.: spells)
+
 * Via microcontroller
 
 OUTPUT
@@ -35,18 +36,18 @@ OUTPUT
 ## Timeline
 
 ### November
-* research of similar projects
-* search for a short story
+* research of similar projects ✓
+* search for a short story ✓
 
 ### December
-* start writing script
-* start testing Unity 3D spatial audio
-* start working on input methods
+* start writing script ✓
+* start testing Unity 3D spatial audio ✓
+* start working on input methods ✓
 
 ### January
 * finished input methods
-* finished story script
-* implement text-to-speech voiceover
+* finished story script ✓
+* implement text-to-speech voiceover 
 * start working on microcontroller
 
 
