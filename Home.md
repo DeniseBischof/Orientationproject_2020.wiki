@@ -22,12 +22,12 @@ OUTPUT
 
 * different endings
 * random Events
-* custom microcontroller (magic wand)
+* custom microcontroller (conjurer's wand)
 * save function
 
 INPUT
 
-* Via microcontroller
+* Via microcontroller/phone movements
 
 OUTPUT
 * Voice acted Interface/Story
@@ -36,17 +36,17 @@ OUTPUT
 ## Timeline
 
 ### November
-* research of similar projects ✓
-* search for a short story ✓
+* research of similar projects **✓**
+* search for a short story **✓**
 
 ### December
-* start writing script ✓
-* start testing Unity 3D spatial audio ✓
-* start working on input methods ✓
+* start writing script **✓**
+* start testing Unity 3D spatial audio **✓**
+* start working on input methods **✓**
 
 ### January
 * finished input methods
-* finished story script ✓
+* finished story script **✓**
 * implement text-to-speech voiceover 
 * start working on microcontroller
 
