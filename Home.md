@@ -6,23 +6,23 @@ This is the Homepage for my Orientationproject for the WS 2020.
 
 ## Worst Case
 
-* customized story matching the auditive playstyle
+* customized story matching the auditive playstyle **✓**
 
 INPUT
-* via Touchscreen
-* Voice commands (e.g.: spells)
+* via Touchscreen **½**
+* Voice commands (e.g.: spells) **✓**
 
 OUTPUT
-* Text-to-Speech Interface
-* Voice acted story parts
-* 3D acoustics
+* Text-to-Speech Interface **½**
+* Voice acted story parts 
+* 3D acoustics **✓**
 * Haptic Feedback via smartphone
 
 ## Best Case
 
-* different endings
-* random Events
-* custom microcontroller (conjurer's wand)
+* different endings **½**
+* random Events **½**
+* custom microcontroller (conjurer's wand) **½**
 * save function
 
 INPUT
