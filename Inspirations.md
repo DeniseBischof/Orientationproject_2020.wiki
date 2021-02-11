@@ -14,6 +14,10 @@ Alt-Frequencies is an audio mystery game where you use the airwaves to open the 
 
 [Sound Of Magic (Audiogame)](https://everbytestudio.com/sound-of-magic-immersives-fantasy-audio-adventure-auf-deutsch/)
 
+## Virtual Barber Shop Hair Cut
+
+[Awesome Binaural Audio](https://www.youtube.com/watch?v=BWKH2HRFw8E)
+
 
 ## Blowback
 
