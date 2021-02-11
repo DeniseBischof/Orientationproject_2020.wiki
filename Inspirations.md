@@ -10,7 +10,7 @@ Alt-Frequencies is an audio mystery game where you use the airwaves to open the 
 
 ## Sound Of Magic
 
-[![IMAGE ALT TEXT HERE](https://lh3.googleusercontent.com/proxy/VK41tBR-fEMPKguMB3sqtvpqkyEYLZCgxRLTXd2u-4KNzNAXEfyIN1DsBBTMhoPUbzdr0VzLXIr5HUo2utx4Cpsg5wEebfUVp5delCgdLYVZM66iVXJhkamf8kFBqzlqSLhbzgUD7mWI1s8ie_cJtAP3P2EwXJoqh0ROtIJZ7ILwkjGh4dqncoknGWo)](https://youtu.be/F69g8rlLtq0)
+[![Trailer](https://lh3.googleusercontent.com/proxy/VK41tBR-fEMPKguMB3sqtvpqkyEYLZCgxRLTXd2u-4KNzNAXEfyIN1DsBBTMhoPUbzdr0VzLXIr5HUo2utx4Cpsg5wEebfUVp5delCgdLYVZM66iVXJhkamf8kFBqzlqSLhbzgUD7mWI1s8ie_cJtAP3P2EwXJoqh0ROtIJZ7ILwkjGh4dqncoknGWo)](https://youtu.be/F69g8rlLtq0)
 
 [Sound Of Magic (Audiogame)](https://everbytestudio.com/sound-of-magic-immersives-fantasy-audio-adventure-auf-deutsch/)
 
