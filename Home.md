@@ -9,29 +9,29 @@ This is the Homepage for my Orientationproject for the WS 2020.
 * customized story matching the auditive playstyle **✓**
 
 INPUT
-* via Touchscreen **½**
+* via Touchscreen **✓**
 * Voice commands (e.g.: spells) **✓**
 
 OUTPUT
-* Text-to-Speech Interface **½**
+* Text-to-Speech Interface **✓**
 * Voice acted story parts 
 * 3D acoustics **✓**
-* Haptic Feedback via smartphone
+* Haptic Feedback via wand (smartphone) **✓**
 
 ## Best Case
 
-* different endings **½**
-* random Events **½**
+* different endings **✓**
+* random Events **✓**
 * custom microcontroller (conjurer's wand) **½**
-* save function
+* save function 
 
 INPUT
 
-* Via microcontroller/phone movements
+* Via microcontroller/phone movements **✓**
 
 OUTPUT
 * Voice acted Interface/Story
-* Haptic feedback via Microcontroller
+* Haptic feedback via Microcontroller **✓**
 
 ## Timeline
 
