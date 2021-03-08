@@ -45,14 +45,14 @@ OUTPUT
 * start working on input methods **✓**
 
 ### January
-* finished input methods
+* finished input methods **✓**
 * finished story script **✓**
-* implement text-to-speech voiceover 
-* start working on microcontroller **½**
+* implement text-to-speech voiceover **✓**
+* start working on microcontroller **✓**
 
 
 ### February
-* start audio recordings
+* start audio recordings **✓**
 * implement microcontroller input
 
 ### March
