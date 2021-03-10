@@ -4,4 +4,4 @@ I wanted to see how a more linear approach would fit this format to make it feel
 
 <img src="https://raw.githubusercontent.com/DeniseBischof/Orientationproject_2020/main/Images/TheBeastInTheCave_Diagram.png" alt="tbitc_diagram" width="600"/>
 
-I sadly couldn't find a voice actor for this part. That's why I decided to use a Text-to-Speech service. I surprisingly liked the monotone and deep voice. There are some quips here and there that bother me, especially the pronunciation of the word "cave" but overall, I think it is easy to listen to. Sadly WebGL's audio plugins are rather bad, which diminishes the overall experience. That's why I'd definitely recommend trying it in the windows editor.
+I sadly couldn't find a voice actor for this part. That's why I decided to use a Text-to-Speech service. I surprisingly liked the monotone and deep voice. There are some quips here and there that bother me, especially the pronunciation of the word "cave" but overall, I think it is easy to listen to. Sadly WebGL's audio plugins are rather bad, which diminishes the overall experience. That's why I'd definitely recommend trying it in the Unity Windows editor.
