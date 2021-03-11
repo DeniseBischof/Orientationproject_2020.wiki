@@ -12,7 +12,7 @@ INPUT
 
 OUTPUT
 * Text-to-Speech Interface **✓**
-* Voice acted story parts 
+* Voice acted story parts **½**
 * 3D acoustics **✓**
 
 ## Best Case
