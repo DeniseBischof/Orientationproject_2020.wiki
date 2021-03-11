@@ -1,7 +1,5 @@
 This is the Homepage for my Orientationproject for the WS 2020.
 
-
-
 ---
 
 ## Worst Case
@@ -16,14 +14,13 @@ OUTPUT
 * Text-to-Speech Interface **✓**
 * Voice acted story parts 
 * 3D acoustics **✓**
-* Haptic Feedback via wand (smartphone) **✓**
 
 ## Best Case
 
 * different endings **✓**
 * random Events **✓**
 * custom microcontroller (conjurer's wand) **½**
-* save function 
+* save function **½**
 
 INPUT
 
@@ -53,13 +50,13 @@ OUTPUT
 
 ### February
 * start audio recordings **✓**
-* implement microcontroller input
+* implement microcontroller input **✓**
 
 ### March
 
-* fixing bugs
-* final testing phase
-* working on details
+* fixing bugs **½**
+* final testing phase **½**
+* working on details **½**
 
 ### April
 
