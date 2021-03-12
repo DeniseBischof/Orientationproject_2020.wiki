@@ -1,6 +1,7 @@
 This is the Homepage for my orientation project for the WS 2020. I decided to start developing an engine to easily create audio games. The main focus was to have an easy and modular system to quickly create narrative-driven games such as [Twine](https://twinery.org/) does for text adventures.
 
 It feels like, nowadays, games are all about graphics. People with weak eyesight are not taken into consideration in the gaming market. Lately, this has become better with big publishers such as Naughty Dog creating easier accessible options for players with impaired eyesight. However, text adventure games from the past are being overlooked, even though they can create incredibly immersive narratives. I believe, that using speech synthesis as well as speech recognition for such games can create a completely new type of immersion which could also be interesting for visually non-impaired people. Audiobooks have a huge fanbase, this tool would allow creating immersive audiobooks, with branching storylines.
+
 ---
 
 ## Worst Case
