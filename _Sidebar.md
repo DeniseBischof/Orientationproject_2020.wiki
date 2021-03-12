@@ -8,7 +8,7 @@
       <li>[[Room System]]</li>
     </ul>
 </li>
-  <li>[[Games
+  <li>[[Games]]
     <ul>
       <li>[[I told you this was a bad idea]]</li>
       <li>[[The Beast in the Cave]]</li>
