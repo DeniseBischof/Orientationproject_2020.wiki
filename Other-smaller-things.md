@@ -1,7 +1,7 @@
-* [Easy method calling](Easy-method-calling)
-* [Random Events](Random-Events)
-* [Spacial audio for mouse movement](Spacial-audio-for-mouse-movement)
-* [Arduino haptic feedback](#4-Arduino-haptic-feedback)
+* [Easy method calling](#Easy-method-calling)
+* [Random Events](#Random-Events)
+* [Spacial audio for mouse movement](#Spacial-audio-for-mouse-movement)
+* [Arduino haptic feedback](#-Arduino-haptic-feedback)
 
 ## Easy method calling
 
