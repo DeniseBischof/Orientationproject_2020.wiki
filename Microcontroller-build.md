@@ -72,6 +72,12 @@ private void readSerialInput()
 
 Building this connection took forever, because the default data control wasn't working. It took quite a long time to find this issue and by pure chance I changed the protocol to DTR which worked.
 
-## Wand-Build
+## Microcontroller build
+
+* [Arduino Nano 33 BLE Sense](https://store.arduino.cc/arduino-nano-33-ble-sense)
+* Micro-vibration-motors
+* 3D casing
+
+The wand itself was made with a 3D printer. Sadly I did not realize, that slim objects can come loose during printing and hilarious shenanigans might ensue. More about that in the presentation.
 
 ![wand build](https://raw.githubusercontent.com/DeniseBischof/Orientationproject_2020/main/Images/Wand_Build.png)
