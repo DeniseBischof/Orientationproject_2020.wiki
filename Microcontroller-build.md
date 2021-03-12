@@ -81,3 +81,8 @@ Building this connection took forever, because the default data control wasn't w
 The wand itself was made with a 3D printer. Sadly I did not realize, that slim objects can come loose during printing and hilarious shenanigans might ensue. More about that in the presentation.
 
 ![wand build](https://raw.githubusercontent.com/DeniseBischof/Orientationproject_2020/main/Images/Wand_Build.png)
+
+<img src="https://raw.githubusercontent.com/DeniseBischof/Orientationproject_2020/main/Images/lol_wand.jpeg" alt="wand" width="200"/>
+<img src="https://raw.githubusercontent.com/DeniseBischof/Orientationproject_2020/main/Images/microcontroller-motor.jpeg" alt="wand" width="200"/>
+<img src="https://raw.githubusercontent.com/DeniseBischof/Orientationproject_2020/main/Images/what%20happened.jpeg" alt="wand" width="200"/>
+<img src="https://raw.githubusercontent.com/DeniseBischof/Orientationproject_2020/main/Images/hmmm.jpeg" alt="wand" width="200"/>
