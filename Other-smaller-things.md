@@ -2,6 +2,7 @@
 * [Random Events](#Random-Events)
 * [Spacial audio for mouse movement](#Spacial-audio-for-mouse-movement)
 * [Arduino haptic feedback](#-Arduino-haptic-feedback)
+* [Save system](#-Save-system)
 
 ## Easy method calling
 
@@ -99,4 +100,30 @@ public void writeSerialOutput()
     }
 }
 
+```
+## Save system
+For saving a third-party plugin was integrated in order to make implementation as easy as possible. In order to use it, lowscope saving simply has to be added to the script. Then an "OnSave()" function is created in the script, in which we can define, which parameters have to be saved. The next time, the game is started again, every variable defined in the save method will be returned through "OnLoad()".
+
+Sadly implementing this made the WebGL games very bug. This is why I had to sadly remove it.
+
+```javascript
+using Lowscope.Saving;
+using UnityEngine;
+public class ExampleScript : MonoBehaviour, ISaveable
+{
+    public void OnLoad(string data)
+    {
+        this.gameObject.name = data;
+    }
+
+    public string OnSave()
+    {
+        return this.gameObject.name;
+    }
+
+    public bool OnSaveCondition()
+    {
+        return true;
+    }
+}
 ```
