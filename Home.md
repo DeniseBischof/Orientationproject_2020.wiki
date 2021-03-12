@@ -19,8 +19,8 @@ OUTPUT
 
 * different endings **✓**
 * random Events **✓**
-* custom microcontroller (conjurer's wand) **½**
-* save function **½**
+* custom microcontroller (conjurer's wand) **✓**
+* save function **½** (WebGL Bug)
 
 INPUT
 
@@ -49,7 +49,7 @@ OUTPUT
 
 
 ### February
-* start audio recordings **✓**
+* start audio recordings **½**
 * implement microcontroller input **✓**
 
 ### March
