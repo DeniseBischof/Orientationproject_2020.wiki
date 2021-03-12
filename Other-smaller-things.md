@@ -1,3 +1,32 @@
+## Easy method calling
+
+In order to make the system as modular as possible, I added an interface, that would call an array of actions whenever a specific command has been called (e.g. recognized word)
+
+I simply call the in Unity integrated event library:
+
+``` javascript
+public class StartThisEvent : UnityEvent { }
+
+private StartThisEvent doThis = new StartThisEvent();
+
+public StartThisEvent ifCommandFound
+        {
+            get { return doThis ; }
+            set { doThis = value; }
+        }
+
+        private void DoThis()
+        {
+            UISystemProfilerApi.AddMarker("Button.onClick", this);
+            doThis.Invoke();
+        }
+```
+
+Using this system, I can simply drag and drop other game objects in the editor into the component field and call them from there without further scripting.
+
+Screenshot: 
+
+
 ## Spacial audio for mouse movement
 
 Since the wand is currently quite hard to get (since we can't really meet) I have decided to at least give auditive feedback using spatial audio in unity.
