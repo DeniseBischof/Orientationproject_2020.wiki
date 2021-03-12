@@ -35,6 +35,7 @@ In order to add some flavour and replayability to games, it makes sense to add s
 ``` javascript
 // starting random audio clip
 audioSource.clip = AudioClipArray[Random.Range(0, AudioClipArray.Length)];
+audioSource.Play();
 ```
 
 ## Spacial audio for mouse movement
