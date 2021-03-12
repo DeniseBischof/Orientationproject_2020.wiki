@@ -2,7 +2,8 @@ The first speech input I implemented, was the [microsoft speech input](https://d
 
 The windows speech library simply has to be imported. Then a keyword recognizer has to be created, that will contain a new dictionary with the words we will add in this example via code. The recognizer will constantly listen for the keywords, and, if found, start the assigned method.
 
-´´´javascript
+```javascript
+
 #if UNITY_EDITOR_WIN
 using UnityEngine.Windows.Speech;
 
@@ -35,3 +36,4 @@ public class DestroyThisObject : MonoBehaviour
     }
 }
 #endif
+```
