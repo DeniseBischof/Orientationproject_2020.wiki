@@ -1,6 +1,6 @@
 
 *  04.03 - 12.03 fixed bugs, changed to nicer audio, uploaded prototypes to itch.io, finished presentation
-*  25.02 - 03.03 implemented new WebGL voice-recognition, fixed bugs, implemented new functions
+*  25.02 - 03.03 implemented new WebGL voice-recognition, fixed bugs, implemented new functions, deleted save system because it broke WebGL
 *  08.02 - 24.02 realized that android/iOS is not used by blind people. Panicked, researched WebGL implementation, added more functions
 *  03.02 - 07.02 implemented save system
 *  25.01 - 02.02 started implementing the audio via [naturalreaders](https://www.naturalreaders.com/) into Unity
