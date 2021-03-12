@@ -28,6 +28,15 @@ Screenshot:
 
 ![screenshot](https://raw.githubusercontent.com/DeniseBischof/Orientationproject_2020/main/Images/methodCall.png)
 
+## Random Events
+
+In order to add some flavour and replayability to games, it makes sense to add some randomized actions. I simply did this by calling the Unity integrated randomizer and turn on specific behaviours or sounds/music. An example would be the music in the Wand Demo, where you a random track starts playing from 3 different songs.
+
+``` javascript
+// starting random audio clip
+audioSource.clip = AudioClipArray[Random.Range(0, AudioClipArray.Length)];
+```
+
 ## Spacial audio for mouse movement
 
 Since the wand is currently quite hard to get (since we can't really meet) I have decided to at least give auditive feedback using spatial audio in unity.
