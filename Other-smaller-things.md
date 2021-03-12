@@ -36,7 +36,7 @@ Screenshot:
 
 ## Random Events
 
-In order to add some flavour and replayability to games, it makes sense to add some randomized actions. I simply did this by calling the Unity integrated randomizer and turn on specific behaviours or sounds/music. An example would be the music in the Wand Demo, where you a random track starts playing from 3 different songs.
+In order to add some flavour and replayability to games, it makes sense to add some randomized actions. I simply did this by calling the Unity integrated randomizer and turn on specific behaviours or sounds/music. An example would be the music in the Wand Demo, where a random track starts playing from 3 different songs.
 
 ``` javascript
 // starting random audio clip
