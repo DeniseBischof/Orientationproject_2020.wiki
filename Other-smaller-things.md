@@ -1,3 +1,8 @@
+* [Easy method calling](##-Easy-method-calling)
+* [Random Events](##-Random-Events)
+* [Spacial audio for mouse movement](#1-this-is-my-header)
+* [Arduino haptic feedback](#1-this-is-my-header)
+
 ## Easy method calling
 
 In order to make the system as modular as possible, I added an interface, that would call an array of actions whenever a specific command has been called (e.g. recognized word)
