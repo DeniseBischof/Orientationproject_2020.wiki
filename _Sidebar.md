@@ -1,8 +1,8 @@
 <ul>
-  <li>Top level page
+  <li>Games
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>I told you this was a bad idea</li>
+      <li>The Beast in the Cave</li>
     </ul>
 </li>
 </ul>
