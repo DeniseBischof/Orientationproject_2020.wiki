@@ -1,6 +1,6 @@
 The gyroscope input was created with an [https://store.arduino.cc/arduino-nano-33-ble-sense](Arduino BLE Sense), which already has a gyroscope integrated. In order to access this, the following code was used:
 
-`#include <Arduino_LSM9DS1.h>
+` #include <Arduino_LSM9DS1.h>
 
 void setup() {
   Serial.begin(9600);
@@ -31,11 +31,11 @@ void loop() {
     Serial.print(',');
     Serial.println(z);
   }
-}`
+} `
 
 This code sends the x,y and z values over a serial port as a string. This was then simply read out by Unity via this code (simplified version):
 
-`using System.IO.Ports;
+` using System.IO.Ports;
 public class GetGyroscopeData : MonoBehaviour
 {
     SerialPort sp = new SerialPort("COM10", 9600);
