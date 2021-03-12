@@ -26,6 +26,7 @@ Using this system, I can simply drag and drop other game objects in the editor i
 
 Screenshot: 
 
+![screenshot](https://raw.githubusercontent.com/DeniseBischof/Orientationproject_2020/main/Images/methodCall.png)
 
 ## Spacial audio for mouse movement
 
