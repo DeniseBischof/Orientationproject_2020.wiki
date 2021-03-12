@@ -1,4 +1,4 @@
-The gyroscope input was created with an [https://store.arduino.cc/arduino-nano-33-ble-sense](Arduino BLE Sense), which already has a gyroscope integrated. In order to access this, the following code was used:
+The gyroscope input was created with an [Arduino BLE Sense](https://store.arduino.cc/arduino-nano-33-ble-sense) which already has a gyroscope integrated. In order to access this, the following code was used:
 
 ```javascript
 #include <Arduino_LSM9DS1.h>
