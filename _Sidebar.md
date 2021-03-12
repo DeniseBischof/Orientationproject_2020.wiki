@@ -6,6 +6,7 @@
       <li>[[Speech input (Microsoft)]]</li>
       <li>[[Speech input (WebGL)]]</li>
       <li>[[Other smaller things]]</li>
+      <li>[[Audio creation]]</li>
     </ul>
 </li>
   <li>[[Games]]
