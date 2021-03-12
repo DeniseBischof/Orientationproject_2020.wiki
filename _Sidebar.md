@@ -5,7 +5,7 @@
       <li>[[Inventory System]]</li>
       <li>[[Speech input (Microsoft)]]</li>
       <li>[[Speech input (WebGL)]]</li>
-      <li>[[Room System]]</li>
+      <li>[[Other smaller things]]</li>
     </ul>
 </li>
   <li>[[Games]]
