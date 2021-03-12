@@ -1,7 +1,7 @@
 <ul>
 <li>[[AAE Components|Different Audio Adventure Engine Components]]
     <ul>
-      <li>[[Gyroscope input]]</li>
+      <li>[[Microcontroller build]]</li>
       <li>[[Inventory System]]</li>
       <li>[[Speech input (Microsoft)]]</li>
       <li>[[Speech input (WebGL)]]</li>
