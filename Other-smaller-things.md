@@ -1,6 +1,6 @@
 * [Easy method calling](#Easy-method-calling)
 * [Random Events](#Random-Events)
-* [Spacial audio for mouse movement](#Spacial-audio-for-mouse-movement)
+* [Spatial audio for mouse movement](#Spatial-audio-for-mouse-movement)
 * [Arduino haptic feedback](#Arduino-haptic-feedback)
 * [Save system](#Save-system)
 
@@ -44,7 +44,7 @@ audioSource.clip = AudioClipArray[Random.Range(0, AudioClipArray.Length)];
 audioSource.Play();
 ```
 
-## Spacial audio for mouse movement
+## Spatial audio for mouse movement
 
 Since the wand is currently quite hard to get (since we can't really meet) I have decided to at least give auditive feedback using spatial audio in unity.
 
